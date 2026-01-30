@@ -1,0 +1,56 @@
+[00:06:17.092] Server  ERROR   ⨯ Error: Cannot find module 'next/dist/client/components/builtin/global-not-found'
+Require stack:
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-server.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/start-server.js
+[00:06:17.119] Server  ERROR   Error: Cannot find module 'next/dist/pages/_error'
+Require stack:
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-server.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/start-server.js
+[00:06:17.132] Server  ERROR   ⨯ Error: Cannot find module 'next/dist/pages/_error'
+Require stack:
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-server.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/start-server.js
+[00:06:17.150] Server  ERROR   Error: Cannot find module 'next/dist/pages/_error'
+Require stack:
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-server.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/start-server.js
+[00:06:17.172] Server  ERROR   ⨯ Error: Cannot find module 'next/dist/client/components/builtin/global-not-found'
+Require stack:
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-server.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/start-server.js
+[00:06:17.187] Server  ERROR   Error: Cannot find module 'next/dist/pages/_error'
+Require stack:
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-server.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/start-server.js
+[00:06:17.200] Server  ERROR   ⨯ Error: Cannot find module 'next/dist/pages/_error'
+Require stack:
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-server.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/start-server.js
+[00:06:17.212] Server  ERROR   Error: Cannot find module 'next/dist/pages/_error'
+Require stack:
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/router-server.js
+- /Users/naleemmohamednabris/Desktop/libra/node_modules/next/dist/server/lib/start-server.js
