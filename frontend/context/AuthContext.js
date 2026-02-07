@@ -95,7 +95,7 @@ export function AuthProvider({ children }) {
     const logout = () => {
         setUser(null);
         removeStorageItem("user");
-        router.push("/login"); // Redirect to login
+        router.push("/auth/login"); // Redirect to login
     };
 
     return (

@@ -63,7 +63,7 @@ export function BookForm({ initialData = null, isEdit = false }) {
             }
 
             setLoading(false)
-            router.push("/admin/books")
+            router.push("/librarian/admin/books")
         }, 500)
     }
 

@@ -12,16 +12,16 @@ export function LibrarianNavbar() {
     const { logout, user } = useAuth()
 
     const navItems = [
-        { href: "/admin/dashboard", label: "Dashboard", icon: LayoutDashboard },
-        { href: "/admin/books", label: "Books", icon: BookOpen },
-        { href: "/admin/categories", label: "Categories", icon: Layers },
-        { href: "/admin/users", label: "Users", icon: Users },
+        { href: "/librarian/admin/dashboard", label: "Dashboard", icon: LayoutDashboard },
+        { href: "/librarian/admin/books", label: "Books", icon: BookOpen },
+        { href: "/librarian/admin/categories", label: "Categories", icon: Layers },
+        { href: "/librarian/admin/users", label: "Users", icon: Users },
     ]
 
     return (
         <div className="border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 sticky top-0 z-50">
             <div className="flex h-16 items-center px-4 md:px-8 max-w-7xl mx-auto">
-                <Link href="/admin/dashboard" className="flex items-center gap-2 font-bold text-xl mr-8 text-primary">
+                <Link href="/librarian/admin/dashboard" className="flex items-center gap-2 font-bold text-xl mr-8 text-primary">
                     <div className="p-1 rounded bg-primary text-primary-foreground">
                         <Library className="h-5 w-5" />
                     </div>

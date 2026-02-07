@@ -42,7 +42,7 @@ export function BookCard({ book }) {
                 <p className="text-xs text-muted-foreground/80 line-clamp-2">{book.description}</p>
             </CardContent>
             <CardFooter className="p-4 pt-0">
-                <Link href={`/books/${book.id}`} className="w-full">
+                <Link href={`/user/books/${book.id}`} className="w-full">
                     <Button className="w-full" variant={book.status === 'available' ? 'default' : 'outline'}>
                         {book.status === 'available' ? 'View Details' : 'Check Status'}
                     </Button>
